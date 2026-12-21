@@ -1,3 +1,9 @@
+chmpx (1.0.117) unstable; urgency=low
+
+  * Changed support OSes and CI configuration - #164
+
+ -- Takeshi Nakatani <ggtakec@gmail.com>  Mon, 21 Dec 2026 13:59:37 +0900
+
 chmpx (1.0.116) unstable; urgency=low
 
   * Prevent unsafe file writes in build script - #162
